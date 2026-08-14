@@ -1,0 +1,24 @@
+[ 
+    
+    {
+        "company": "PLN ULP Semarang Timur",
+		"logo":"images/logoPLN.webp",
+        "position": "Magang Distribusi Tenaga Listrik",
+        "year": "Agustus 2024 - Desember 2024",
+        "description": "Terlibat dalam kegiatan operasional dan pemeliharaan jaringan distribusi tenaga listrik, termasuk mengikuti proses pemadaman terencana sebagai bagian dari pekerjaan pemeliharaan jaringan. Saya juga berpartisipasi dalam inspeksi Jaringan Tegangan Menengah (JTM) dan Jaringan Tegangan Rendah (JTR), pengukuran beban transformator, identifikasi gangguan jaringan, serta penyusunan laporan hasil inspeksi. Melalui pengalaman ini, saya memperoleh pemahaman mengenai operasional sistem distribusi listrik, prosedur pemeliharaan jaringan, serta pentingnya menjaga keandalan dan kontinuitas penyaluran tenaga listrik."
+    },
+    {
+        "company": "PPSDM Migas",
+        "logo":"images/logo PPSDM Migas.jpg",
+        "position": "Magang Sistem Pembangkit Listrik",
+        "year":"Maret 2025",
+        "description":"Mempelajari operasional dan pemeliharaan diesel generator sebagai bagian dari sistem pembangkit listrik. Saya terlibat dalam pemantauan parameter operasi mesin seperti suhu, tekanan oli, dan sistem pendingin, serta mengikuti kegiatan preventive dan corrective maintenance, termasuk inspeksi serta penggantian komponen. Selain itu, saya turut membantu inspeksi dan pemeliharaan peralatan listrik di area power plant untuk mendukung keandalan dan kontinuitas operasional."
+    },
+    {
+        "company": "PLN UP2D Jawa Tengah & DIY",
+        "logo":"images/logoPLN.webp",
+        "position": "Asisten Pemeliharaan Listrik",
+        "year":"Mei 2025 - Juli 2025",
+        "description":"Terlibat dalam perancangan dan perbaikan keypad Feeder Overcurrent Relay (MICOM P142), pengecekan serta pengisian baterai UPS, dan kegiatan inspeksi serta pemeliharaan peralatan di Gardu Induk guna mendukung keandalan sistem proteksi dan kontinuitas operasional."
+    }
+]

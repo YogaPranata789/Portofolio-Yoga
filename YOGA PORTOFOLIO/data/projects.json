@@ -1,0 +1,29 @@
+[
+    {
+        "title": "Perbaikan Keypad Feeder Overcurrent Relay (Micom P142)",
+        "year": "2025",
+        "partner": "PLN UP2D Jawa Tengah & DIY",
+        "role": "Magang Teknik Elektro",
+        "description": "Melakukan pengembangan dan perbaikan keypad Feeder Overcurrent Relay (MICOM P142) sebagai bagian dari pemeliharaan sistem proteksi pada jaringan distribusi tenaga listrik. Proses pengerjaan meliputi perancangan, perakitan, pengujian fungsional, serta evaluasi perangkat untuk memastikan keypad beroperasi secara andal sesuai kebutuhan sistem.",
+        "image": "images/ProjectPLNUP2D.jpeg",
+        "link": ""
+    },
+    {
+        "title": "Desain Off - Grid PV Sistem Untuk Otomasi Pada Smart Greenhouse",
+        "year": "2026",
+        "partner": "Universitas Semarang",
+        "role": "Proyek Tugas Akhir",
+        "description": "Merancang dan membangun prototipe Smart Greenhouse berbasis PLTS off-grid dengan melakukan analisis kebutuhan energi, desain sistem kelistrikan, instalasi panel surya, baterai, Solar Charge Controller (SCC), serta pengujian performa. Sistem berhasil menyediakan suplai energi mandiri yang stabil untuk mendukung operasional smart greenhouse.",
+        "image": "images/projectTA.png",
+        "link": ""
+    },
+    {
+        "title": "Perahu Wisata Elektrik Berbasis PLTS Off-Grid",
+        "year": "2026",
+        "partner": "Universitas Semarang",
+        "role": "Instalasi Sistem",
+        "description": "Berpartisipasi dalam pembangunan perahu wisata elektrik berbasis PLTS off-grid pada kegiatan Pengabdian kepada Masyarakat (PKM) di Desa Surodadi, Kecamatan Sayung, Kabupaten Demak. Berperan dalam proses instalasi sistem PLTS Off-grid untuk mendukung penerapan energi terbarukan pada perahu wisata elektrik.",
+        "image": "images/Gambarkapal.jpeg",
+        "link": ""
+    }
+]

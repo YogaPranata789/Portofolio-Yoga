@@ -1,0 +1,68 @@
+{
+    "name": "YOGA PRANATA BUANA - Electrical Engineering ",
+    "description": "Lulusan S1 Teknik Elektro konsentrasi Arus Kuat dengan pemahaman pada sistem tenaga listrik, distribusi tenaga listrik, serta pemeliharaan peralatan kelistrikan. Memiliki pengalaman magang di bidang inspeksi jaringan distribusi, pemeliharaan Gardu Induk, operasional dan pemeliharaan pembangkit listrik, serta pengembangan sistem otomasi Smart Greenhouse dengan pemanfaatan Pembangkit Listrik Tenaga Surya (PLTS) off-grid. Terbiasa bekerja secara teliti, sistematis, dan mampu bekerja dalam tim. Memiliki minat berkarier di bidang sistem tenaga listrik, pemeliharaan, proteksi sistem tenaga, energi terbarukan, dan otomasi industri, serta siap terus belajar dan mengembangkan kompetensi sesuai perkembangan teknologi industri.",
+    "profileImage": "images/foto yoga.jpeg",
+    "email": "yogapranata2004@gmail.com",
+    "phone": "(+62) 878-9733-3805",
+    "socialMedia": [
+        {
+            "platform": "LinkedIn",
+            "url": "https://www.linkedin.com/in/davindra-daffa-areninio-1530242b8"
+        },
+        {
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/yogapranata20/"
+        }
+    ],
+    "cv": {
+			"text": "Download CV",
+			"file": "docs/CVYogabaru.pdf",
+			"icon": "fas fa-file-pdf"
+	},
+   "skills": [
+        {
+            "name": "Electrical Engineering",
+            "icon": "fas fa-bolt"
+        },
+        {
+            "name": "Control & Instrumentation",
+            "icon": "fas fa-sliders-h"
+        },
+        {
+            "name": "Electrical Wiring Diagram",
+            "icon": "fas fa-project-diagram"
+        },
+        {
+            "name": "Microcontroller",
+            "icon": "fas fa-microchip"
+        },
+        {
+            "name": "Internet of Things",
+            "icon": "fas fa-wifi"
+        },
+        {
+            "name": "Electrical Maintenance",
+            "icon": "fas fa-tools"
+        },
+        {
+            "name": "Monitoring System",
+            "icon": "fas fa-chart-line"
+        },
+        {
+            "name": "Renewable Energy",
+            "icon": "fas fa-solar-panel"
+        },
+        {
+            "name": "Microsoft Office",
+            "icon": "fas fa-desktop"
+        },
+        {
+            "name": "Teamwork",
+            "icon": "fas fa-users"
+        },
+        {
+            "name": "Comunication",
+            "icon": "fas fa-users"
+        }
+    ]
+}
